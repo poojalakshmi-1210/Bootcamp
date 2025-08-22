@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    .head{
+        text-align: center;
+         background-color: rgb(52, 64, 55);
+        height: 60px;
+    
+    }
+
+    .head input{
+        position: relative;
+        height: 30px;
+        width: 300px;
+        border-radius: 10px;
+        border: 2px white;
+        margin:10px;
+    }
+    .head img{
+        position:absolute;
+        height: 60px;
+        width:100px;
+        display: flex;
+
+    }
+    .head label{
+        color: aliceblue;
+        text-align: left;
+    }
+
+
+ li {
+            padding-right: 100px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            font-size: x-large;
+
+ }
+   .navbar li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+
+      header ul{
+            
+            list-style: none;
+            display:flex;
+            margin:0;
+            padding: 0;
+}
+.navbar{
+    background-color: rgb(76, 76, 77);
+    position: sticky;
+    height: 50px;
+   
+}
+ .cards {
+
+            height:450px;
+            width:300px;
+             border-radius: 20px;
+             box-shadow: 10px 20px 30px rgb(168, 173, 202);
+             transition-duration: 4s;
+
+        } 
+        .cards img{
+            height:auto;
+            width: 100%;
+
+            border-top-left-radius:10px ;
+            border-top-right-radius: 10px;
+            
+        }
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+           
+            justify-content: space-evenly;
+            margin-top: 40px;
+            margin-bottom: 50px;
+        }
+        .cards:hover{
+            transform: scale(1.05);
+        }
+    
+    
+       body{
+        background-color: gray;
+       }
+       .top{
+        text-decoration: none;
+        background-color: rgb(52, 64, 55); 
+        width: 100%px;
+        height:50px;
+         margin-top: 100px;
+         display:flex;
+         justify-content: center;
+       
+         
+       
+       }
+       .top a{
+        color: aliceblue;
+        text-decoration: none;
+        font-size: x-large;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        
+        
+      
+        }
+           
+           .overall{
+            background-color:black;
+            width: 100%;
+            display:flex;
+            justify-content: space-around;
+            color: aliceblue;
+            height:400px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+           
+        }
+        
+        .footer1 li{
+            list-style: none;
+        }
+        .sub{
+            text-align: center; 
+            margin:70px;
+                
+        }
+        .sub input{
+            border:10px yellow;
+            border-radius: 10px;
+            padding: 10px;
+            background-color: yellow;
+            padding-right: 50px;
+            padding-left: 50px;
+        }
+        .sub p a{
+            text-decoration: none;       
+              font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .sub h3{
+             font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .logo{
+            background-color: gray;
+            margin:0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+           
+        }
+        .logo img{
+            width:200px;
+            height:100px;
+            justify-content: center;
+            margin-bottom: 100px;
+           
+
+        }
+
+        .pic img{
+            height:500px;
+            width: 100%;
+            margin: 0;
+            position: relative;
+
+        }
+        .overall{
+            height:200px;
+
+        }
+
+        *{
+            margin: 0;
+            /* padding: 0;
+            box-sizing: border-box; */
+        }
+        #container{
+            transition-duration: 1s;
+            background-image: url(./6670883.jpg);
+            height: 600px;
+            width:100%;
+            background-size:100% 100%;
+            /* background-position: left; */
+            /* background-repeat: no-repeat;
+            background-position: center; */
+           
+
+        }
+
+        .mini img{
+            height:80px;
+            width: 120px;
+        }
+        .mini{
+            display: flex;
+            position: absolute;
+            bottom: 20%;
+            right: 100px;
+        }
+        .arrow img{
+            height: 80px;
+            }
+        #arrow1{
+            position:absolute ;
+            top:50%;
+            transform: rotateY(180deg);
+            
+        }
+        #arrow2{
+            position:absolute ;
+            right: 0;
+            top: 50%;
+           
+        }
+        .smallcards{
+            display:flex;
+             height:400px;
+            width:400px;
+             border-radius: 20px;
+             transition-duration: 4s;
+             
+        }
+        .smallcards img{
+              height:auto;
+            width: 100%;
+            padding:50px;
+
+            border-top-left-radius:10px ;
+            border-top-right-radius: 10px;
+             }
+        .mini.active{
+            opacity:1;
+        }
+
+        .mini img:hover{
+            transform:scale(1.2);
+            opacity:1;
+            outline-color:white;
+        }
+
+        .smallcards:hover{
+            transform: scale(1.05);
+        }
+        @media screen and (min-width:768px){
+           
+            .header ul{
+                background-color: blanchedalmond;
+                display:flex;
+                justify-content:space-around;
+                text-decoration: none;
+                list-style-type:none;
+                padding:20px;
+                font-size:x-large;
+            }
+            .icon{
+                display:none;
+            }
+        }
+    
+</style>
+
+
+
+
+
+</head>
+<body>
+    <header>
+        <div class="head">
+            <img src="./1124999.jpg" alt="">
+            <label for="search bar"></label>
+                <input type="text" placeholder="Search here">
+                <i class="fa-solid fa-cart-shopping"></i>
+            <label for="Login">Add Cart</label>
+
+        </div>
+
+        <div class="navbar">
+           <ul>
+             <li><a href="#">HOME</a></li>
+              <li><a href="#">NEW CARS</a></li>
+               <li><a href="#">PREOWNED</a></li>
+                <li><a href="#">SERVICES</a></li>
+                 <li><a href="#">EXPLORE</a></li>
+                  <li><a href="#">OFFERS</a></li>
+                   <li><a href="#">CONTACT US</a></li>
+                  <li><a href="#">BUY NOW</a></li>
+          
+           </ul>
+    </header>
+    <br>   
+     <div id="container">
+        
+        <div class="arrow">
+            <img onclick="changeimg1()" id="arrow1" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTStuphZUN59iRiR7nMtC-RZYJYo0IuzcwK1w&s" alt="right">
+            <img onclick="changeimg()" id="arrow2" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTStuphZUN59iRiR7nMtC-RZYJYo0IuzcwK1w&s" alt="left">
+        </div>
+
+
+        <div class="mini">
+           <img class="img active" onclick= "change(0)" src= "./asset/795679.jpg" alt="">
+           <img class="img" onclick= "change(1)"  src="./795680.jpg" alt="">
+           <img class="img" onclick= "change(2)" src="./795682.jpg" alt="">
+           <img class="img" onclick= "change(3)"  src="./795674.jpg" alt="">
+         
+        </div>
+    </div>
+    <script src="./product.js"></script> 
+
+
+    <div class="container">
+    <div class="cards">
+        <img src="https://www.bmw-kunexclusive-chennai.in/sites/default/files/2023-01/Harman_Kardon_R05_P01.jpg" alt="">
+        <p>INTERIOR</p>
+    </div>
+     <div class="cards">
+        <img src="https://www.bmw-kunexclusive-chennai.in/sites/default/files/2023-01/Headlights.jpg" alt="">
+        <p>EXTERIOR</p>
+    </div>
+     <div class="cards">
+        <img src="https://www.bmw-kunexclusive-chennai.in/sites/default/files/2023-01/DI22_000058515-S.jpg" alt="">
+        <p>TECHNOLOGY</p>
+    </div>
+    <div class="cards">
+        <img src="https://www.bmw-kunexclusive-chennai.in/sites/default/files/2021-01/_0000_BMW%20TwinPower%20Turbo%204-cylinder%20diesel%20engines.jpg" alt="">
+        <p>DRIVING DYNAMICS</p>
+    </div>
+    </div>
+
+
+
+    <div class="smallcards">
+
+        <img src="./795694.jpg" alt="">
+        <img src="./795698.jpg" alt="">
+        <img src="./795703.jpg" alt="">
+
+
+</div>
+    <br>    
+    <hr>
+    <div class="sub">
+        <h3>See personalized recommendations</h3>
+
+        <a href="./asset/sign.html">
+            
+        <input type="button" value="Sign in">
+        </a>
+        <p>New Customer? <a href="#">Start Here</a></p>
+    </div>
+
+
+    <hr>
+
+    <div class="top">
+       <a href="#">Back to top</a>
+    </div>
+
+
+    <footer>
+        <div class="overall">
+        <div class="footer1">
+          <ul>
+              <li>Get to know us</li>
+           
+            <li>About Us</li>
+            <li>Careers</li>
+            <li>Amazon Sience</li>
+           </ul>
+           </div>
+            <div class="footer1">
+          <ul>
+              <li>Contact us</li>
+           
+            <li>Twitter</li>
+            <li>Face book</li>
+            <li>Instagram</li>
+           </ul>
+           </div>
+            <div class="footer1">
+          <ul>
+             <li>Become a Partner</li>
+            <li>Sell products</li>
+            <li>Advertise</li>
+            <li>Amazon Sience</li>
+           </ul>
+           </div>
+<div>
+</div>
+    </footer>
+   
+    <div class="logo">
+<img src="./1124999.jpg" alt="">
+
+        </div>
+
+
+
+</body>
+</html>
